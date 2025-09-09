@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UrbanVerse - Gaming Community</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://unpkg.com/feather-icons"></script>
+    <script src="https://cdn.jsdelivr.net/npm/feather-icons/dist/feather.min.js"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Ubuntu:wght@400;700&display=swap');
+        
+        body {
+            font-family: 'Ubuntu', sans-serif;
+            background-color: #0a0a0a;
+            color: #e0e0e0;
+        }
+        
+        .minecraft-font {
+            font-family: 'Press Start 2P', cursive;
+        }
+        
+        .discord-bg {
+            background-color: #36393f;
+        }
+        
+        .discord-text {
+            color: #dcddde;
+        }
+        
+        .discord-accent {
+            color: #7289da;
+        }
+        
+        .minecraft-bg {
+            background-image: url('http://static.photos/black/1200x630/42');
+            background-size: cover;
+            background-position: center;
+            border: 4px solid #8B0000;
+            box-shadow: 0 0 15px rgba(139, 0, 0, 0.5);
+        }
+        
+        .minecraft-border {
+            border: 4px solid #555;
+            background-color: rgba(0, 0, 0, 0.7);
+        }
+        
+        .progress-bar {
+            height: 30px;
+            background-color: #333;
+            border-radius: 0;
+            overflow: hidden;
+        }
+        
+        .progress-fill {
+            height: 100%;
+            background-color: #8B0000;
+            width: 30%;
+        }
+        
+        .btn-discord {
+            background-color: #7289da;
+            transition: all 0.3s;
+        }
+        
+        .btn-discord:hover {
+            background-color: #677bc4;
+            transform: translateY(-2px);
+        }
+        
+        .btn-minecraft {
+            background-color: #8B0000;
+            transition: all 0.3s;
+        }
+        
+        .btn-minecraft:hover {
+            background-color: #6d0000;
+            transform: translateY(-2px);
+        }
+        
+        .news-card {
+            background-color: rgba(20, 20, 20, 0.8);
+            border-left: 4px solid #8B0000;
+            transition: all 0.3s;
+        }
+        
+        .news-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(139, 0, 0, 0.3);
+        }
+    </style>
+</head>
+<body class="min-h-screen">
+    <!-- Navigation -->
+    <nav class="bg-black text-red-600 py-4 px-6 shadow-lg sticky top-0 z-50">
+        <div class="container mx-auto flex justify-between items-center">
+            <div class="flex items-center space-x-2">
+                <i data-feather="globe" class="w-8 h-8"></i>
+                <span class="text-2xl font-bold">UrbanVerse</span>
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#minecraft" class="hover:text-white transition">Minecraft</a>
+                <a href="#discord" class="hover:text-white transition">Discord</a>
+                <a href="#news" class="hover:text-white transition">News</a>
+            </div>
+            <div class="md:hidden">
+                <i data-feather="menu" class="w-8 h-8"></i>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative h-screen flex items-center justify-center bg-black overflow-hidden">
+        <div class="absolute inset-0 bg-gradient-to-b from-black to-red-900 opacity-70"></div>
+        <div class="absolute inset-0 flex items-center justify-center">
+            <div class="w-full h-full bg-black opacity-50"></div>
+        </div>
+        <div class="relative z-10 text-center px-4">
+            <h1 class="text-5xl md:text-7xl font-bold text-red-600 mb-6" data-aos="fade-down">UrbanVerse</h1>
+            <p class="text-xl md:text-2xl text-white mb-8 max-w-2xl mx-auto" data-aos="fade-up" data-aos-delay="200">
+                Deine Gaming Community für Minecraft & mehr
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4" data-aos="fade-up" data-aos-delay="400">
+                <a href="#minecraft" class="btn-minecraft text-white py-3 px-6 rounded font-bold">
+                    Minecraft Server
+                </a>
+                <a href="https://discord.gg/7yS2fCXDFr" target="_blank" class="btn-discord text-white py-3 px-6 rounded font-bold">
+                    Discord beitreten
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Minecraft Section -->
+    <section id="minecraft" class="py-16 minecraft-bg">
+        <div class="container mx-auto px-4">
+            <div class="minecraft-border p-8 max-w-4xl mx-auto" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold text-red-600 minecraft-font mb-6">UrbanVerse Minecraft</h2>
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <p class="text-white mb-6">
+                            Unser Minecraft Server ist derzeit in Entwicklung! Tauche ein in eine einzigartige Welt mit spannenden Features und einer lebendigen Community.
+                        </p>
+                        <div class="mb-6">
+                            <h3 class="text-xl text-red-500 minecraft-font mb-2">Server Status</h3>
+                            <div class="progress-bar">
+                                <div class="progress-fill flex items-center justify-center">
+                                    <span class="text-white text-sm">30% fertig</span>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn-minecraft text-white py-2 px-4 rounded font-bold">
+                            Mehr erfahren
+                        </button>
+                    </div>
+                    <div class="hidden md:block">
+                        <img src="http://static.photos/gaming/640x360/42" alt="Minecraft Screenshot" class="w-full h-auto border-4 border-gray-700">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Discord Section -->
+    <section id="discord" class="py-16 discord-bg">
+        <div class="container mx-auto px-4">
+            <div class="max-w-4xl mx-auto" data-aos="fade-up">
+                <h2 class="text-3xl md:text-4xl font-bold discord-accent mb-6">UrbanVerse Discord</h2>
+                <div class="grid md:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <div class="bg-gray-800 p-6 rounded-lg mb-6">
+                            <div class="flex items-center space-x-4 mb-4">
+                                <div class="w-12 h-12 rounded-full bg-gray-700 flex items-center justify-center">
+                                    <i data-feather="users" class="text-white"></i>
+                                </div>
+                                <div>
+                                    <h3 class="text-xl font-bold discord-text">Community Stats</h3>
+                                    <p class="discord-text">UrbanVerse Discord</p>
+                                </div>
+                            </div>
+                            <div class="grid grid-cols-2 gap-4">
+                                <div class="bg-gray-700 p-3 rounded">
+                                    <p class="text-sm discord-text">Mitglieder</p>
+                                    <p class="text-xl font-bold discord-accent">26</p>
+                                </div>
+                                <div class="bg-gray-700 p-3 rounded">
+                                    <p class="text-sm discord-text">Online</p>
+                                    <p class="text-xl font-bold discord-accent">6</p>
+                                </div>
+                            </div>
+                        </div>
+                        <a href="https://discord.gg/7yS2fCXDFr" target="_blank" class="btn-discord text-white py-3 px-6 rounded font-bold inline-flex items-center">
+                            <i data-feather="discord" class="mr-2"></i> UrbanVerse beitreten
+                        </a>
+                    </div>
+                    <div class="hidden md:block">
+                        <img src="http://static.photos/technology/640x360/42" alt="Discord Screenshot" class="w-full h-auto rounded-lg border-4 border-gray-700">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- News Section -->
+    <section id="news" class="py-16 bg-black">
+        <div class="container mx-auto px-4">
+            <h2 class="text-3xl md:text-4xl font-bold text-red-600 text-center mb-12" data-aos="fade-down">Aktuelle News</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- News Card 1 -->
+                <div class="news-card p-6 rounded-lg" data-aos="fade-up" data-aos-delay="100">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-red-600 flex items-center justify-center mr-3">
+                            <i data-feather="alert-circle" class="text-white"></i>
+                        </div>
+                        <span class="text-sm text-gray-400">Vor 2 Tagen</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Server Wartung</h3>
+                    <p class="text-gray-300 mb-4">
+                        Am Wochenende stehen wichtige Wartungsarbeiten an. Der Server wird für ca. 2 Stunden nicht erreichbar sein.
+                    </p>
+                    <a href="#" class="text-red-500 hover:text-red-400 flex items-center">
+                        Mehr lesen <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+                
+                <!-- News Card 2 -->
+                <div class="news-card p-6 rounded-lg" data-aos="fade-up" data-aos-delay="200">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-blue-500 flex items-center justify-center mr-3">
+                            <i data-feather="award" class="text-white"></i>
+                        </div>
+                        <span class="text-sm text-gray-400">Vor 1 Woche</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Bauwettbewerb</h3>
+                    <p class="text-gray-300 mb-4">
+                        Unser monatlicher Bauwettbewerb startet! Thema diesmal: "Mittelalterliche Stadt". Mitmachen und tolle Preise gewinnen!
+                    </p>
+                    <a href="#" class="text-red-500 hover:text-red-400 flex items-center">
+                        Mehr lesen <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+                
+                <!-- News Card 3 -->
+                <div class="news-card p-6 rounded-lg" data-aos="fade-up" data-aos-delay="300">
+                    <div class="flex items-center mb-4">
+                        <div class="w-10 h-10 rounded-full bg-green-500 flex items-center justify-center mr-3">
+                            <i data-feather="users" class="text-white"></i>
+                        </div>
+                        <span class="text-sm text-gray-400">Vor 2 Wochen</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-3">Neue Mitglieder</h3>
+                    <p class="text-gray-300 mb-4">
+                        Willkommen an unsere 5 neuen Mitglieder! Wir freuen uns, euch in unserer Community begrüßen zu dürfen.
+                    </p>
+                    <a href="#" class="text-red-500 hover:text-red-400 flex items-center">
+                        Mehr lesen <i data-feather="arrow-right" class="ml-1 w-4 h-4"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black text-gray-400 py-8 border-t border-gray-800">
+        <div class="container mx-auto px-4">
+            <div class="grid md:grid-cols-4 gap-8">
+                <div>
+                    <h3 class="text-xl font-bold text-red-600 mb-4">UrbanVerse</h3>
+                    <p>Deine Gaming Community für Minecraft und mehr. Gemeinsam spielen, bauen und Spaß haben!</p>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Links</h4>
+                    <ul class="space-y-2">
+                        <li><a href="#minecraft" class="hover:text-red-500 transition">Minecraft</a></li>
+                        <li><a href="#discord" class="hover:text-red-500 transition">Discord</a></li>
+                        <li><a href="#news" class="hover:text-red-500 transition">News</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Social Media</h4>
+                    <div class="flex space-x-4">
+                        <a href="#" class="hover:text-red-500 transition">
+                            <i data-feather="twitter"></i>
+                        </a>
+                        <a href="#" class="hover:text-red-500 transition">
+                            <i data-feather="instagram"></i>
+                        </a>
+                        <a href="#" class="hover:text-red-500 transition">
+                            <i data-feather="youtube"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-bold text-white mb-4">Kontakt</h4>
+                    <p>Fragen oder Anregungen?</p>
+                    <a href="https://discord.gg/7yS2fCXDFr" target="_blank" class="text-red-500 hover:text-red-400 inline-flex items-center mt-2">
+                        <i data-feather="message-circle" class="mr-2"></i> Discord
+                    </a>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-8 pt-8 text-center">
+                <p>&copy; 2023 UrbanVerse. Alle Rechte vorbehalten.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        AOS.init({
+            duration: 800,
+            easing: 'ease-in-out',
+            once: true
+        });
+        feather.replace();
+    </script>
+</body>
+</html>
